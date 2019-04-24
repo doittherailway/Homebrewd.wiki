@@ -1,8 +1,8 @@
-Welcome to the wiki for this project!
+Welcome to the wiki for this clone full stack project!
 
-As you can tell, I don't know what to call my FullStack Project yet.
+## Design Documents
 
-But here's the schema:
+View the app live soon at [tbd...](https://github.com/doittherailway/Homebrewd/wiki/)
 
 * [Schema](https://github.com/doittherailway/iDontKnowWhatToCallMyFSP/wiki/Schema)
 
