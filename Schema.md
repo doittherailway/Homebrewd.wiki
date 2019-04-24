@@ -25,6 +25,8 @@
 | `description` | text          | not null              |
 | `category`    | string        | not null              |
 | `abv`         | float/decimal | optional              |
+| `created_at`  | datetime      | not null              |
+| `updated_at`  | datetime      | not null              |
 
 * index on name _maybe unique?_
 * brewery_id references `breweries`
@@ -57,5 +59,7 @@
 | `name`        | string    | not null, indexed     |
 | `description` | text      | not null              |
 | `location`    | string    | optional              |
+| `created_at`  | datetime  | not null              |
+| `updated_at`  | datetime  | not null              |
 
 * index on name _maybe unique_
