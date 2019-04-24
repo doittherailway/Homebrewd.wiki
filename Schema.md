@@ -23,7 +23,7 @@
 | `name`        | string        | not null, indexed     |
 | `brewery_id`  | integer       | not null, indexed     |
 | `description` | text          | not null              |
-| `category`    | string        | not null              |
+| `style`       | string        | not null              |
 | `abv`         | float/decimal | optional              |
 | `created_at`  | datetime      | not null              |
 | `updated_at`  | datetime      | not null              |
@@ -31,7 +31,7 @@
 * index on name _maybe unique?_
 * brewery_id references `breweries`
 * index on brewery_id
-* _potentially add things like IBU, turn category into its own model and store only category_id here, image?_
+* _potentially add things like IBU, turn style into its own model and store only category_id here, image?_
 
 **`checkins`**
 
