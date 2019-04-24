@@ -37,12 +37,12 @@
 
 | Column Name  | Data Type     | Details               |
 |--------------|---------------|-----------------------|
-| id           | integer       | not null, primary key |
-| user_id      | integer       | not null, indexed     |
-| beer_id      | integer       | not null, indexed     |
-| description  | text          | not null              |
-| rating       | integer       | not null ?            |
-| location     | string        | optional              |
+| `id`         | integer       | not null, primary key |
+| `user_id`    | integer       | not null, indexed     |
+| `beer_id`    | integer       | not null, indexed     |
+| `description`| text          | not null              |
+| `rating`     | integer       | not null ?            |
+| `location`   | string        | optional              |
 | `created_at` | datetime      | not null              |
 | `updated_at` | datetime      | not null              |
 
