@@ -1,4 +1,4 @@
-**`Users`**
+**`users`**
 
 | Column Name      | Data Type | Details                   |
 |------------------|-----------|---------------------------|
@@ -14,3 +14,35 @@
 * index on username, unique: true
 * index on session_token, unique: true
 * _potentially add more fields to match signup on Untappd (eg birthday, location etc)_
+
+**`beers`**
+
+| Column Name   | Data Type     | Details               |
+|---------------|---------------|-----------------------|
+| `id`          | integer       | not null, primary key |
+| `name`        | string        | not null, indexed     |
+| `brewery_id`  | integer       | not null, indexed     |
+| `description` | text          | not null              |
+| `type`        | string        | not null              |
+| `abv`         | float/decimal | optional              |
+
+* index on name _maybe unique?_
+* brewery_id references `breweries`
+* index on brewery_id
+* _potentially add things like IBU, turn type into its own model and store only type_id here, image?_
+
+**`checkins`**
+
+| Column Name | Data Type     | Details               |
+|-------------|---------------|-----------------------|
+| id          | integer       | not null, primary key |
+| user_id     | integer       | not null, indexed     |
+| beer_id     | integer       | not null, indexed     |
+| description | text          | not null              |
+| rating      | decimal/float | not null ?            |
+| location    | string        | optional              |
+
+* index on user_id, beer_id
+* user_id references `users`
+* beer_id references `beers`
+* _optional bonus: add location_id to add Venues_
