@@ -1,17 +1,21 @@
 # MVP List
 
-### 1. Hosting on Heroku (/2019)
+Homebrewd, an Untappd clone, is a beer rating/review application that allows users to check-in and rate home-brewed beers.
 
-### 2. New account creation, login, and guest/demo login
+### 1. Hosting on Heroku 
 
-### 3. Beers
-
-### 4. Checkins
-
-### 5. Review Feed
-
-### 6. Profile
-
-### 7. Search (bonus)
-
-### 8. Production README
+### 2. New account creation, login, and guest/demo login (2 days)
+* Users can sign up, sign in, log out
+* Users can use a demo login to try the site
+* Users can't use certain features without logging in (creating and checking in beers)
+### 3. Beers (2 days)
+* Logged in users can add beers
+### 4. Checkins (2.5 days)
+* Logged in users can checkin beers
+### 5. Review Feed (1 day)
+* Users have a feed of all checked in beers
+### 6. Profile (1 day)
+* Users have a public profile of their checked in beers
+### 7. Search (bonus) (1 day)
+* Users can search for beers
+### 8. Production README (0.5 days)
