@@ -19,16 +19,16 @@
 
 **`beers`**
 
-| Column Name   | Data Type     | Details               |
-|---------------|---------------|-----------------------|
-| `id`          | integer       | not null, primary key |
-| `name`        | string        | not null, indexed     |
-| `brewery_id`  | integer       | not null, indexed     |
-| `description` | text          | not null              |
-| `type`        | string        | not null              |
-| `abv`         | float/decimal | optional              |
-| `created_at`  | datetime      | not null              |
-| `updated_at`  | datetime      | not null              |
+| Column Name   | Data Type     | Details                        |
+|---------------|---------------|--------------------------------|
+| `id`          | integer       | not null, primary key          |
+| `name`        | string        | not null, indexed              |
+| `brewery_id`  | integer       | not null, indexed, foreign_key |
+| `description` | text          | not null                       |
+| `type`        | string        | not null                       |
+| `abv`         | float/decimal | optional                       |
+| `created_at`  | datetime      | not null                       |
+| `updated_at`  | datetime      | not null                       |
 
 * index on name _maybe unique?_
 * brewery_id references `breweries`
@@ -37,16 +37,16 @@
 
 **`checkins`**
 
-| Column Name  | Data Type     | Details               |
-|--------------|---------------|-----------------------|
-| `id`         | integer       | not null, primary key |
-| `user_id`    | integer       | not null, indexed     |
-| `beer_id`    | integer       | not null, indexed     |
-| `description`| text          | not null              |
-| `rating`     | integer       | not null ?            |
-| `location`   | string        | optional              |
-| `created_at` | datetime      | not null              |
-| `updated_at` | datetime      | not null              |
+| Column Name  | Data Type     | Details                        |
+|--------------|---------------|--------------------------------|
+| `id`         | integer       | not null, primary key          |
+| `user_id`    | integer       | not null, indexed, foreign_key |
+| `beer_id`    | integer       | not null, indexed, foreign_key |
+| `description`| text          | not null                       |
+| `rating`     | integer       | not null                       |
+| `location`   | string        | optional                       |
+| `created_at` | datetime      | not null                       |
+| `updated_at` | datetime      | not null                       |
 
 * index on user_id, beer_id
 * user_id references `users`
