@@ -13,7 +13,6 @@ Homebrewd, an Untappd clone, is a beer rating/review application that allows use
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-*
 ### 4. Checkins (2.5 days)
 * Logged in users can checkin beers
 * Adequate styling
