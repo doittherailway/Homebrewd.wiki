@@ -4,6 +4,7 @@ Welcome to the wiki for this clone full stack project!
 
 View the app live soon at [tbd...](https://github.com/doittherailway/Homebrewd/wiki/)
 
+* [MVP List](https://github.com/doittherailway/Homebrewd/wiki/MVP-List)
 * [Schema](https://github.com/doittherailway/iDontKnowWhatToCallMyFSP/wiki/Schema)
 * [Sample State](https://github.com/doittherailway/Homebrewd/wiki/Sample-State)
 
