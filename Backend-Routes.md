@@ -1,10 +1,11 @@
-# Backend Routes
-***
-### HTML
+Backend Routes
+======
+HTML
+------
 * `GET /` `StaticPagesController#root`
-***
-### API Endpoints
-***
+
+API Endpoints
+------
 ### `users`
 * `POST /api/users` - sign up
 * `GET /api/users/:id` - returns user profile page
