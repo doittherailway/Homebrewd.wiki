@@ -22,5 +22,5 @@ API Endpoints
 * `DELETE /api/beers/:id` - remove/delete a beer
 
 ### `checkins`
-* `POST /api/beer/:id/checkin` - check in a beer
+* `POST /api/beers/:id/checkin` - check in a beer
  
