@@ -26,16 +26,14 @@ The following routes, defined in `App`, will render components between `Navbar` 
 * `/beers`
   * `BeerIndex`
     * `BeerIndexItem`
-* `/beer/new`
+* `/beers/new`
   * `BeerForm`
-* `/beer/:beerId`
+* `/beers/:beerId`
   * `BeerShow`
   * `CheckinIndex`
     * `CheckinIndexItem`
-* `/beer/:beerId/edit`
+* `/beers/:beerId/edit`
   * `BeerForm`
-* `/beer/checkin`
-  * `CheckinForm`
 
 
 
