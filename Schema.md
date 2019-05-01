@@ -22,7 +22,7 @@
 | Column Name   | Data Type     | Details                        |
 |---------------|---------------|--------------------------------|
 | `id`          | integer       | not null, primary key          |
-| `name`        | string        | not null, indexed              |
+| `name`        | string        | not null, indexed, unique      |
 | `brewery_id`  | integer       | not null, indexed, foreign_key |
 | `description` | text          | not null                       |
 | `type`        | string        | not null                       |
@@ -30,7 +30,7 @@
 | `created_at`  | datetime      | not null                       |
 | `updated_at`  | datetime      | not null                       |
 
-* index on name _maybe unique?_
+* index on name, unique
 * brewery_id references `breweries`
 * index on brewery_id
 * _potentially add things like IBU, turn type into its own model and store only category_id here, image?_
