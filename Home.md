@@ -2,7 +2,7 @@ Welcome to the wiki for Homebrewd, a clone full stack project!
 
 ## Design Documents
 
-View the app live soon at [tbd...](https://github.com/doittherailway/Homebrewd/wiki/)
+View the app [live](https://homebrewd-app.herokuapp.com/#/)
 
 * [MVP List](https://github.com/doittherailway/Homebrewd/wiki/MVP-List)
 * [Schema](https://github.com/doittherailway/iDontKnowWhatToCallMyFSP/wiki/Schema)
