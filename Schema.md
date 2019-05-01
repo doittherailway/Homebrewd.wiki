@@ -55,13 +55,13 @@
 
 **`breweries`**
 
-| Column Name   | Data Type | Details               |
-|---------------|-----------|-----------------------|
-| `id`          | integer   | not null, primary key |
-| `name`        | string    | not null, indexed     |
-| `description` | text      | not null              |
-| `location`    | string    | optional              |
-| `created_at`  | datetime  | not null              |
-| `updated_at`  | datetime  | not null              |
+| Column Name   | Data Type | Details                   |
+|---------------|-----------|---------------------------|
+| `id`          | integer   | not null, primary key     |
+| `name`        | string    | not null, indexed, unique |
+| `description` | text      | not null                  |
+| `location`    | string    | optional                  |
+| `created_at`  | datetime  | not null                  |
+| `updated_at`  | datetime  | not null                  |
 
-* index on name _maybe unique_
+* index on name unique
